@@ -59,11 +59,27 @@ model/knowledge.json
 result.json
 debug_scrape.py
 
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+agent_state.db*
+database_backup_*
+
 # Logs
 *.log
 logs/
+agent.log*
+
+# API Keys and Secrets
+*.key
+*.pem
+*.p12
+keys/
+secrets/
 
 # Virtual environments
+.venv
 venv/
 env/
 ENV/
@@ -83,3 +99,33 @@ dmypy.json
 
 # Ruff
 .ruff_cache/
+
+# FastAPI/Uvicorn
+*.pid
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Backup files
+*.bak
+*.backup
+*~
+README_old.md
+
+# OS specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Development artifacts
+scratch/
+todo.md
+notes.txt
+draft_*
