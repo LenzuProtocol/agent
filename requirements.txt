@@ -1,3 +1,23 @@
-Cmake
+# Core dependencies
+web3==7.6.0
+eth-account==0.13.4
+python-dotenv==1.0.1
+
+# AI/ML dependencies
+langchain==0.3.17
+langchain_core==0.3.33
+langchain_openai==0.2.13
+openai>=1.0.0
+
+# Utilities
+pydantic==2.10.6
+
+# Optional: API mode
 fastapi==0.115.8
 uvicorn==0.34.0
+
+# Testing dependencies
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+pytest-mock==3.12.0
